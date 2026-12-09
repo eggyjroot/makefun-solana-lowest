@@ -1,7 +1,7 @@
 """Solana Lowest Price entry: writes the one-line call to /output/entry.txt."""
 from pathlib import Path
 
-ENTRY = "$52.46: -12.5%, 74.17-29.3%, $61.17 dies <$62.94 double-top, 75% long, ETFs $0x5 sessions; $2.6M DEX longs $57.63 break>$1.1M 53.25-50>Dec5 low $53.02>BB $52.58-12c>Fri low $51.74."
+ENTRY = "$52.46: -13.0%, 74.17-29.3%, $61.16 caps under $62.94 double-top, 75% long, ETF -$12.2M Dec8; $58.54 break>$2.6M $57.63>$10M 53.54-84>Dec5 $53.02>BB $52.58-12c>Dec4 $52.10."
 
 def main() -> None:
     # Competition gate: the entry line must fit 1-180 characters.
